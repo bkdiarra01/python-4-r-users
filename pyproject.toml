@@ -4,9 +4,12 @@ version = "0.1.0"
 requires-python = ">= 3.9.0"
 dependencies = [
     "black>=25.11.0",
+    "jinja2>=3.1.6",
     "lets-plot>=4.8.2",
     "palmerpenguins>=0.1.6",
     "polar>=0.0.127",
     "polars>=1.36.1",
     "pyarrow>=21.0.0",
+    "skimpy>=0.0.18",
+    "toml>=0.10.2",
 ]
